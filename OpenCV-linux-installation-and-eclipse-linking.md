@@ -52,3 +52,7 @@ In the upper field add separately these libraries (I added more than needed for 
 
 opencv_core ; opencv_imgproc ; opencv_imgcodecs ; opencv_highgui ; opencv_video ; opencv_videoio ;
 
+## Other issues ##
+
+I also run into a problem when compiling the project. It is solved here
+ http://stackoverflow.com/questions/27907343/error-while-loading-shared-libraries-libopencv-core-so-3-0
